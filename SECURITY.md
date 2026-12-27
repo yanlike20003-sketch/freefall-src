@@ -1,4 +1,5 @@
 # Security
+<p align="center"><a href="SECURITY.zh.md">中文</a></p>
 
 Freefall can see your screen and, in `--live` mode, control your mouse and keyboard. Treat it like any tool with those powers.
 

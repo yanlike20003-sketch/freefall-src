@@ -1,4 +1,5 @@
 # Contributing
+<p align="center"><a href="CONTRIBUTING.zh.md">中文</a></p>
 
 Thanks for helping. A few rules keep this project safe to run on people's machines.
 

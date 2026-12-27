@@ -1,4 +1,5 @@
 # Benchmarks
+<p align="center"><a href="BENCHMARKS.zh.md">中文</a></p>
 
 ## Planner models on fixture tasks (partial)
 

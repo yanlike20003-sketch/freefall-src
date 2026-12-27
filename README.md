@@ -1,3 +1,5 @@
+<p align="center"><a href="README.md">English</a> · <a href="README.zh.md">中文</a></p>
+
 <h1 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/freefall-logo-dark.png">
